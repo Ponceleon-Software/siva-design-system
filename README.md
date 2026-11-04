@@ -20,4 +20,14 @@ Installers need GitHub Packages read access and a short-lived `GITHUB_TOKEN` in 
 - Tenant persistence and DOM scope belong to each product. The resolver does not read storage, network data, or React.
 - Success, warning, danger, and information colors are semantic and are never changed by tenant primary color.
 
+## Component sizing contract
+
+The three products share these visual metrics even when their React primitives differ:
+
+- Controls: 32 px default, 28 px small, 36 px large; 10 px horizontal padding and 14 px label text.
+- Radii: 10 px for menu and control surfaces, 12 px for buttons and inputs, 16 px for cards.
+- Sidebar: 256 px expanded, 48 px collapsed; 32 px menu rows, 16 px icons, and 10 px monospace uppercase group labels.
+- Cards: 16 px padding and a 1 px ring or border; badges: 20 px height and 12 px text.
+- Product primitives keep their own interaction behavior, but they map to these metrics through local adapters.
+
 The package does not include components, fonts, screens, or layout behavior. Consumers load their existing component primitives and map their local aliases to these tokens.
