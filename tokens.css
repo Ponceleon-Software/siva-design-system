@@ -2,6 +2,10 @@
 :root {
   color-scheme: light;
 
+  --siva-font-sans: "Geist Variable", ui-sans-serif, system-ui, sans-serif;
+  --siva-font-heading: var(--siva-font-sans);
+  --siva-font-mono: ui-monospace, SFMono-Regular, Menlo, monospace;
+
   --siva-color-canvas: #f7f6f2;
   --siva-color-surface: #fffefc;
   --siva-color-surface-raised: #fffefc;
@@ -11,6 +15,14 @@
   --siva-color-border-input: #dedad2;
   --siva-color-accent-surface: #e7efe9;
   --siva-color-accent-text: #143d2b;
+  --siva-color-secondary: #ece9e2;
+  --siva-color-secondary-text: #24221f;
+  --siva-color-muted: #efede8;
+  --siva-color-muted-text: #716e66;
+  --siva-color-sidebar: #f2f0ea;
+  --siva-color-sidebar-text: #191816;
+  --siva-color-sidebar-accent: #e6e2d9;
+  --siva-color-sidebar-border: #e0dbd1;
 
   --siva-color-primary: #0f6b4a;
   --siva-color-primary-foreground: #f7fbf8;
@@ -24,6 +36,7 @@
   --siva-color-success: #18794e;
   --siva-color-warning: #b45309;
   --siva-color-danger: #c93b3b;
+  --siva-color-danger-foreground: #fff8f8;
   --siva-color-info: #2563eb;
 
   --siva-radius-base: 0.75rem;
@@ -49,6 +62,14 @@
   --siva-color-border-input: #303034;
   --siva-color-accent-surface: #1d2a24;
   --siva-color-accent-text: #e7f7ef;
+  --siva-color-secondary: #222225;
+  --siva-color-secondary-text: #f4f2ee;
+  --siva-color-muted: #1b1b1e;
+  --siva-color-muted-text: #a5a29b;
+  --siva-color-sidebar: #111113;
+  --siva-color-sidebar-text: #f4f2ee;
+  --siva-color-sidebar-accent: #202024;
+  --siva-color-sidebar-border: #29292d;
 
   --siva-color-primary: #55d6a4;
   --siva-color-primary-foreground: #07110c;
@@ -62,6 +83,7 @@
   --siva-color-success: #6ee7b7;
   --siva-color-warning: #fbbf24;
   --siva-color-danger: #f87171;
+  --siva-color-danger-foreground: #1a0808;
   --siva-color-info: #93c5fd;
 
   --siva-shadow-sm: 0 1px 3px rgb(0 0 0 / 24%);
