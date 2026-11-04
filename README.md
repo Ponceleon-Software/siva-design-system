@@ -14,7 +14,7 @@ Installers need GitHub Packages read access and a short-lived `GITHUB_TOKEN` in 
 
 ## Contract
 
-- `tokens.css` declares SIVA base, semantic, state, surface, radius, and shadow tokens. ERP values define the light default; dark mode values preserve the existing SIVA dark palette.
+- `tokens.css` declares SIVA base, semantic, state, surface, radius, and shadow tokens. ERP values define the light default; dark mode values preserve the existing SIVA dark palette. Brand accent foregrounds are explicit tokens to keep small text and icons readable over accent fills.
 - `resolvePrimaryTokens(color)` normalizes a hex color and chooses the higher-contrast black or white foreground. It returns CSS variable values plus the measured contrast ratio.
 - `resolveThemeVariables(preferences, product)` applies only the capabilities enabled for that product. ERP and POS enable the primary color; Social Commerce also has future background and radius extension points.
 - Tenant persistence and DOM scope belong to each product. The resolver does not read storage, network data, or React.

@@ -1,6 +1,6 @@
 {
   "name": "@ponceleon-software/siva-design-tokens",
-  "version": "0.1.2",
+  "version": "0.1.3",
   "description": "Design tokens and tenant theme resolver shared by SIVA products.",
   "type": "module",
   "license": "UNLICENSED",
