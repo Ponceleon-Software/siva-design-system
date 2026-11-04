@@ -1,0 +1,76 @@
+/* SIVA Core Design System: semantic defaults shared across product adapters. */
+:root {
+  color-scheme: light;
+
+  --siva-color-canvas: #f7f6f2;
+  --siva-color-surface: #fffefc;
+  --siva-color-surface-raised: #fffefc;
+  --siva-color-text: #191816;
+  --siva-color-text-muted: #716e66;
+  --siva-color-border: #e2ded6;
+  --siva-color-border-input: #dedad2;
+  --siva-color-accent-surface: #e7efe9;
+  --siva-color-accent-text: #143d2b;
+
+  --siva-color-primary: #0f6b4a;
+  --siva-color-primary-foreground: #f7fbf8;
+  --siva-color-primary-soft: color-mix(in srgb, var(--siva-color-primary) 14%, transparent);
+  --siva-color-primary-hover: color-mix(in srgb, var(--siva-color-primary) 88%, #000);
+  --siva-color-ring: var(--siva-color-primary);
+
+  --siva-color-brand-orange: #f0603f;
+  --siva-color-brand-orange-hover: #e2542f;
+  --siva-color-brand-orange-strong: #d9502f;
+  --siva-color-success: #18794e;
+  --siva-color-warning: #b45309;
+  --siva-color-danger: #c93b3b;
+  --siva-color-info: #2563eb;
+
+  --siva-radius-base: 0.75rem;
+  --siva-shadow-sm: 0 1px 2px rgb(25 24 22 / 5%);
+  --siva-shadow-md: 0 12px 32px rgb(25 24 22 / 9%);
+
+  /* Future storefront customization aliases; no controls persist these yet. */
+  --siva-store-canvas: var(--siva-color-canvas);
+  --siva-store-surface: var(--siva-color-surface);
+  --siva-store-radius: var(--siva-radius-base);
+}
+
+.dark,
+:root[data-pos-mode='dark'] {
+  color-scheme: dark;
+
+  --siva-color-canvas: #0b0b0c;
+  --siva-color-surface: #141416;
+  --siva-color-surface-raised: #171719;
+  --siva-color-text: #f4f2ee;
+  --siva-color-text-muted: #a5a29b;
+  --siva-color-border: #2a2a2e;
+  --siva-color-border-input: #303034;
+  --siva-color-accent-surface: #1d2a24;
+  --siva-color-accent-text: #e7f7ef;
+
+  --siva-color-primary: #55d6a4;
+  --siva-color-primary-foreground: #07110c;
+  --siva-color-primary-soft: color-mix(in srgb, var(--siva-color-primary) 14%, transparent);
+  --siva-color-primary-hover: color-mix(in srgb, var(--siva-color-primary) 88%, #000);
+  --siva-color-ring: var(--siva-color-primary);
+
+  --siva-color-brand-orange: #ff8a6b;
+  --siva-color-brand-orange-hover: #ff7755;
+  --siva-color-brand-orange-strong: #ff8a6b;
+  --siva-color-success: #6ee7b7;
+  --siva-color-warning: #fbbf24;
+  --siva-color-danger: #f87171;
+  --siva-color-info: #93c5fd;
+
+  --siva-shadow-sm: 0 1px 3px rgb(0 0 0 / 24%);
+  --siva-shadow-md: 0 12px 32px rgb(0 0 0 / 34%);
+
+  --siva-store-canvas: var(--siva-color-canvas);
+  --siva-store-surface: var(--siva-color-surface);
+}
+
+:root[data-pos-mode='light'] {
+  color-scheme: light;
+}

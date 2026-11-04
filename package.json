@@ -1,0 +1,27 @@
+{
+  "name": "@ponceleon-software/siva-design-tokens",
+  "version": "0.1.0",
+  "description": "Design tokens and tenant theme resolver shared by SIVA products.",
+  "type": "module",
+  "license": "UNLICENSED",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/Ponceleon-Software/siva-design-system.git"
+  },
+  "files": [
+    "tokens.css",
+    "src/index.js",
+    "src/index.d.ts"
+  ],
+  "exports": {
+    ".": {
+      "types": "./src/index.d.ts",
+      "import": "./src/index.js",
+      "default": "./src/index.js"
+    },
+    "./tokens.css": "./tokens.css"
+  },
+  "publishConfig": {
+    "registry": "https://npm.pkg.github.com"
+  }
+}
