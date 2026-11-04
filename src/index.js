@@ -46,7 +46,7 @@ export function contrastRatio(first, second) {
 /** Selects the stronger black/white text color and exposes its measured ratio. */
 export function resolvePrimaryTokens(primary = DEFAULT_PRIMARY) {
   const color = normalizeHexColor(primary) ?? DEFAULT_PRIMARY;
-  const darkForeground = '#111614';
+  const darkForeground = '#000000';
   const lightForeground = '#ffffff';
   const darkRatio = contrastRatio(color, darkForeground);
   const lightRatio = contrastRatio(color, lightForeground);
